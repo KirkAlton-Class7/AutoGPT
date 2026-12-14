@@ -1,0 +1,31 @@
+revision: b31d60276a56a7dcae931bc33e04e1b94a7b6194
+total: 3981
+root_landmarks:
+  - LICENSE
+  - README.md
+file_groups:
+  - extension: .png
+    count: 777
+    kind: PNG
+  - extension: .py
+    count: 715
+    kind: Python
+  - extension: .ts
+    count: 231
+    kind: TypeScript
+  - extension: .md
+    count: 133
+    kind: Markdown
+  - extension: .yml
+    count: 40
+    kind: YAML
+  - extension: .js
+    count: 24
+    kind: JavaScript
+  - extension: .yaml
+    count: 22
+    kind: YAML
+  - extension: .svg
+    count: 9
+    kind: SVG
+reproduce: git ls-tree -r --name-only <revision>
