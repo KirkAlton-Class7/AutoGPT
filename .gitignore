@@ -178,3 +178,6 @@ autogpt_platform/backend/settings.py
 *.ign.*
 .test-contents
 .claude/settings.local.json
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
